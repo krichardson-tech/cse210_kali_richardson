@@ -1,17 +1,22 @@
 class SimpleGoal : BaseGoal
 {
 
-    public SimpleGoal(string name, string description, int points, bool complete, string goalType) : base (name, description, points, complete, goalType)
+    public SimpleGoal(string name, string description, int points, bool complete) : base (name, description, points, complete, "Simple Goal")
     {
     }
 
-    public SimpleGoal() : base("SimpleGoal")
+    public SimpleGoal() : base("Simple Goal")
     {
     }
 
     public override int RecordEvent()
     {
-        // TODO!!!!!!!!!!!!!!
+        if (!_complete) //if _complete is not true
+        {
+            _complete = true;
+            return _points;
+        }
+
         return 0;
     }
 }
