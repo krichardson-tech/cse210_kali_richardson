@@ -12,6 +12,11 @@ class Goals
         _totalScore = totalScore;
     }
 
+    public void AddGoal(BaseGoal goal)
+    {
+        _goals.Add(goal);
+    }
+
     public void LoadGoals()
     {
         ObtainFileName();
