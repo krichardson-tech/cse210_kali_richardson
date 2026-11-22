@@ -4,14 +4,54 @@ class Program
 {
     static void Main(string[] args)
     {
-        // be sure to add the current point amount above the menu cause i didnt put it with the menu
-        
-        // BaseGoal myGoal = new BaseGoal("BaseGoal");
-        // Console.WriteLine(myGoal.GetConsoleString());
+        List<BaseGoal> goalList = new List<BaseGoal>();
+        Goals goals = new Goals(goalList, "", 0);
+        Menu menu = new Menu();
 
-        SimpleGoal mySimpleGoal = new SimpleGoal();
-        Console.WriteLine(mySimpleGoal.GetConsoleString());
-        mySimpleGoal.MarkComplete();
-        Console.WriteLine(mySimpleGoal.GetConsoleString());
+        int choice = 0;
+
+        while (choice != 6)
+        {
+            goals.DisplayScore();
+
+            choice = menu.DisplayMenu();
+
+            if (choice == 1)
+            {
+                int choice2 = menu.DisplayGoalMenu();
+
+                if (choice2 == 1)
+                {
+                    SimpleGoal goal = new SimpleGoal();
+                    goals.AddGoal(goal);
+                }
+                else if (choice2 == 2)
+                {
+                    EternalGoal goal = new EternalGoal();
+                    goals.AddGoal(goal);
+                }
+                else if (choice2 == 3)
+                {
+                    ChecklistGoal goal = new ChecklistGoal();
+                    goals.AddGoal(goal);
+                }
+            }
+            else if (choice == 2)
+            {
+                goals.DisplayGoals();
+            }
+            else if (choice == 3)
+            {
+                goals.SaveGoals();
+            }
+            else if (choice == 4)
+            {
+                goals.LoadGoals();
+            }
+            else if (choice == 5)
+            {
+                goals.RecordEvent();
+            }
+        }
     }
 }
