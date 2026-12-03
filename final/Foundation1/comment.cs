@@ -8,4 +8,9 @@ class Comment
         _name = name;
         _text = text;
     }
+
+    public string GetComment()
+    {
+        return $"{_name} - {_text}";
+    }
 }
