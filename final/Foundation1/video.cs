@@ -18,6 +18,16 @@ class Video
         _comments.Add(comment);
     }
 
+    public string GetVideoInfo()
+    {
+        return $"{_title} by {_author} - {_seconds} seconds - {CountComments()} comments";
+    }
+
+    public List<Comment> GetComments()
+    {
+        return _comments; 
+    }
+
     public int CountComments()
     {
         int count = 0;

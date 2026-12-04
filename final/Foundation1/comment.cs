@@ -11,6 +11,6 @@ class Comment
 
     public string GetComment()
     {
-        return $"{_name} - {_text}";
+        return $"{_name}: {_text}";
     }
 }
