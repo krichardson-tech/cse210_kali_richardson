@@ -7,11 +7,11 @@ class Program
         //making the videos
         List<Video> myVideo = new List<Video>();
 
-        Video video1 = new Video("How to write a letter", "Mr.Write", 300);
+        Video video1 = new Video("'How to write a letter'", "Mr.Write", 300);
         myVideo.Add(video1);
-        Video video2 = new Video("Funny Pets", "PetStalker", 700);
+        Video video2 = new Video("'Funny Pets'", "PetStalker", 700);
         myVideo.Add(video2);
-        Video video3 = new Video("Bush Pranking", "The Prankster", 500);
+        Video video3 = new Video("'Bush Pranking'", "The Prankster", 500);
         myVideo.Add(video3);
 
 
@@ -25,18 +25,33 @@ class Program
 
         // comments for video2
         Comment comment4 = new Comment("P3t<3L0v3r", "awwww, theyre sooooo cute!");
-        video1.StoreComments(comment4);
+        video2.StoreComments(comment4);
         Comment comment5 = new Comment("l0$3rK!ng13", "oof, i hope that dogs ok");
-        video1.StoreComments(comment5);
+        video2.StoreComments(comment5);
         Comment comment6 = new Comment("$p4cy$t3c", "hahahahahahahahaha that parrot is a riot!");
-        video1.StoreComments(comment6);
+        video2.StoreComments(comment6);
 
         // comments for video3
         Comment comment7 = new Comment("P30pl3W4tch3r", "lol, that mans reaction cracked me up");
-        video1.StoreComments(comment7);
+        video3.StoreComments(comment7);
         Comment comment8 = new Comment("IL0veB4g3ls", "not me getting jumpdcared by the one that got jumpscared");
-        video1.StoreComments(comment8);
+        video3.StoreComments(comment8);
         Comment comment10 = new Comment("m!n!m3l!$tF3110w", "#ascendingfromfright");
-        video1.StoreComments(comment10);
+        video3.StoreComments(comment10);
+
+
+        // displaying the video, its info, and amount of comments for each
+        foreach (Video video in myVideo)
+        {
+            Console.WriteLine(video.GetVideoInfo());
+
+            foreach (Comment comment in video.GetComments())
+            {
+                Console.WriteLine(comment.GetComment());
+            }
+
+            Console.WriteLine();
+        }
+
     }
 }
