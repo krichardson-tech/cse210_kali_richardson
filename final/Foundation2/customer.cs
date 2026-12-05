@@ -9,7 +9,7 @@ class Customer
         _address = address;
     }
 
-    public bool USResident()
+    public bool USAResident()
     {
         return _address.USAResident(); 
     }
