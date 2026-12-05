@@ -16,6 +16,6 @@ class Customer
 
     public string GetShippingInfo()
     {
-        return $"{_name}\n{_address.FullAddress}";
+        return $"{_name}\n{_address.FullAddress()}";
     }
 }
