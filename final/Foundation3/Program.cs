@@ -20,9 +20,9 @@ class Program
 
     // calling and displaying each event
         Console.WriteLine("~~~");
-        Console.WriteLine($"*Event 1*\n|Standard Details|\n{lecture.StandardDetails()}\n|Full Details|\n{lecture.FullDetails()}\n|Short Description|\n{lecture.ShortDescription()}\n\n");
-        Console.WriteLine($"*Event 2*\n|Standard Details|\n{reception.StandardDetails()}\n|Full Details|\n{reception.FullDetails()}\n|Short Description|\n{reception.ShortDescription()}\n\n");
-        Console.WriteLine($"*Event 3*\n|Standard Details|\n{outdoorGathering.StandardDetails()}\n|Full Details|\n{outdoorGathering.FullDetails()}\n|Short Description|\n{outdoorGathering.ShortDescription()}\n\n");
+        Console.WriteLine($"*Event 1*\n|Standard Details|\n{lecture.StandardDetails()}\n|Full Details|\n{lecture.FullDetails()}\n|Short Description|\n{lecture.ShortDescription()}");
+        Console.WriteLine($"*Event 2*\n|Standard Details|\n{reception.StandardDetails()}\n|Full Details|\n{reception.FullDetails()}\n|Short Description|\n{reception.ShortDescription()}");
+        Console.WriteLine($"*Event 3*\n|Standard Details|\n{outdoorGathering.StandardDetails()}\n|Full Details|\n{outdoorGathering.FullDetails()}\n|Short Description|\n{outdoorGathering.ShortDescription()}");
         Console.WriteLine("~~~");
 
     }

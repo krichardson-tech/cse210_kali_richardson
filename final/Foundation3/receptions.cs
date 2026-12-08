@@ -9,12 +9,12 @@ class Receptions : Event
 
     public override string FullDetails()
     {
-        return $"{StandardDetails()} \n---\n RSVP at {_rsvpEmail}";
+        return $"*Reception* {StandardDetails()}\nRSVP at {_rsvpEmail}";
     }
 
     public override string ShortDescription()
     {
-        return $"Reception: {TinyDetails()}";
+        return $"Reception: {TinyDetails()}\n\n";
     }
 
 }

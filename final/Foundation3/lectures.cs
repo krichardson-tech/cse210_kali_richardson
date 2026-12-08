@@ -11,12 +11,12 @@ class Lectures : Event
 
     public override string FullDetails()
     {
-        return $"{StandardDetails()} \n---\n Speaker: {_speaker} - capacity: {_capacity}";
+        return $"*Lecture* {StandardDetails()}\nSpeaker: {_speaker} - capacity: {_capacity}";
     }
 
     public override string ShortDescription()
     {
-        return $"Lecture: {TinyDetails()}";
+        return $"Lecture: {TinyDetails()}\n\n";
     }
 
 }

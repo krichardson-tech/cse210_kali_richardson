@@ -15,6 +15,6 @@ class Address
 
     public string FullAddress()
     {
-        return $"{_street} \n{_city}, {_stateOrProvince} \n{_country}";
+        return $"{_street}\n{_city}, {_stateOrProvince}\n{_country}\n";
     }
 }

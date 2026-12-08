@@ -9,12 +9,12 @@ class OutdoorGatherings : Event
 
     public override string FullDetails()
     {
-        return $"{StandardDetails()} \n---\n Weather Forecast: {_weather}";
+        return $"*Outdoor Gathering* {StandardDetails()}\nWeather Forecast: {_weather}";
     }
 
     public override string ShortDescription()
     {
-        return $"Outdoor Gathering: {TinyDetails()}";
+        return $"Outdoor Gathering: {TinyDetails()}\n\n";
     }
 
 }
