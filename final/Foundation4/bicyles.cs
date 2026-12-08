@@ -24,7 +24,7 @@ class StationaryBicycles : Activity
 
     public override string GetActivityName()
     {
-        return "Stationary Bicycle Activity";
+        return "Cycling";
     }
 
 }

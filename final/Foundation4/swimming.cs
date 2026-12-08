@@ -24,7 +24,7 @@ class SwimmingPoolLaps : Activity
 
     public override string GetActivityName()
     {
-        return "Swimming Pool Lap Activity";
+        return "Swimming";
     }
 
 }

@@ -24,7 +24,7 @@ class Running : Activity
 
     public override string GetActivityName()
     {
-        return "Running Activity";
+        return "Running";
     }
 
 }

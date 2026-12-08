@@ -36,7 +36,7 @@ class Activity
 
     public string GetSummary()
     {
-        return $"{_date.ToString("dd MMM yyyy")} {GetActivityName()} ({_minutes} min)- Distance {GetDistance()} miles, Speed: {GetSpeed()} mph, Pace: {GetPace()} min per mile";
+        return $"{_date.ToString("dd MMM yyyy")} {GetActivityName()} ({_minutes} min)- Distance {GetDistance():F1} miles, Speed: {GetSpeed():F1} mph, Pace: {GetPace():F1} min per mile";
     }
 
 }
