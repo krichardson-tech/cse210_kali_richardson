@@ -20,6 +20,11 @@ abstract class Event
         return $"{_title}: {_description} - {_date}:{_time} - {_address.FullAddress()}";
     }
 
+    public string TinyDetails()
+    {
+        return $"{_title} - {_date}";
+    }
+
     public abstract string FullDetails();
 
     public abstract string ShortDescription();
