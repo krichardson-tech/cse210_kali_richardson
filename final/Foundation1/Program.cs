@@ -4,7 +4,7 @@ class Program
 {
     static void Main(string[] args)
     {
-        //making the videos
+    //making the videos
         List<Video> myVideo = new List<Video>();
 
         Video video1 = new Video("'How to write a letter'", "Mr.Write", 300);
@@ -39,8 +39,7 @@ class Program
         Comment comment10 = new Comment("m!n!m3l!$tF3110w", "#ascendingfromfright");
         video3.StoreComments(comment10);
 
-
-        // displaying the video, its info, and amount of comments for each
+    // displaying the video, its info, and amount of comments for each
         foreach (Video video in myVideo)
         {
             Console.WriteLine(video.GetVideoInfo());
