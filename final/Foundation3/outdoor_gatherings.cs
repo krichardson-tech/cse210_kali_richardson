@@ -16,4 +16,5 @@ class OutdoorGatherings : Event
     {
         return $"Outdoor Gathering: {TinyDetails()}";
     }
+    
 }
