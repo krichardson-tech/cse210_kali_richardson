@@ -17,10 +17,12 @@ class Program
         activities.Add(activity3);
 
     // call getsummary for each item in the list and display it
+        Console.WriteLine("~~~");
         foreach (Activity activity in activities)
         {
             Console.WriteLine($"{activity.GetSummary()}\n");
         }
+        Console.WriteLine("~~~");
 
     }
 }
