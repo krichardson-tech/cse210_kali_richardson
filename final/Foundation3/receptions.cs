@@ -14,7 +14,7 @@ class Receptions : Event
 
     public override string ShortDescription()
     {
-        return $"Lecture: {TinyDetails()}";
+        return $"Reception: {TinyDetails()}";
     }
 
 }
