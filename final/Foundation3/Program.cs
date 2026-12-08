@@ -18,7 +18,12 @@ class Program
 
         OutdoorGatherings outdoorGathering = new OutdoorGatherings("Tennis Tournament", "This event is an all inclusive tennis tournament for all skill levels.", new DateOnly(2027, 9, 12), new TimeOnly(16, 15), address3, "Cloudy but warm");
 
-    // 
+    // calling and displaying each event
+        Console.WriteLine("~~~");
+        Console.WriteLine($"*Event 1*\n|Standard Details|\n{lecture.StandardDetails()}\n|Full Details|\n{lecture.FullDetails()}\n|Short Description|\n{lecture.ShortDescription()}\n\n");
+        Console.WriteLine($"*Event 2*\n|Standard Details|\n{reception.StandardDetails()}\n|Full Details|\n{reception.FullDetails()}\n|Short Description|\n{reception.ShortDescription()}\n\n");
+        Console.WriteLine($"*Event 3*\n|Standard Details|\n{outdoorGathering.StandardDetails()}\n|Full Details|\n{outdoorGathering.FullDetails()}\n|Short Description|\n{outdoorGathering.ShortDescription()}\n\n");
+        Console.WriteLine("~~~");
 
     }
 }
