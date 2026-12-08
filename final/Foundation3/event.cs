@@ -17,7 +17,7 @@ abstract class Event
 
     public string StandardDetails()
     {
-        return $"{_title}: {_description} - {_date}:{_time} - {_address}";
+        return $"{_title}: {_description} - {_date}:{_time} - {_address.FullAddress()}";
     }
 
     public abstract string FullDetails();
